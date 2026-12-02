@@ -1,11 +1,11 @@
 {
   "claude_code": {
-    "last_id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
+    "last_id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
   },
   "cursor": {
     "last_link": "https://cursor.com/changelog/voice-chat"
   },
   "github": {
-    "last_link": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages"
+    "last_link": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
   }
 }
