@@ -1,11 +1,11 @@
 {
   "claude_code": {
-    "last_id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336"
+    "last_id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
   },
   "cursor": {
     "last_link": "https://cursor.com/changelog/voice-chat"
   },
   "github": {
-    "last_link": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
+    "last_link": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/"
   }
 }
