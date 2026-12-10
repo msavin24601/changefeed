@@ -1,11 +1,11 @@
 {
   "claude_code": {
-    "last_id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341"
+    "last_id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345"
   },
   "cursor": {
     "last_link": "https://cursor.com/changelog/multiplayer-slack"
   },
   "github": {
-    "last_link": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/"
+    "last_link": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/"
   }
 }
