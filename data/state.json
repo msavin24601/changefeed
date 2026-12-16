@@ -1,11 +1,11 @@
 {
   "claude_code": {
-    "last_id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+    "last_id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
   },
   "cursor": {
     "last_link": "https://cursor.com/changelog/multiplayer-slack"
   },
   "github": {
-    "last_link": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+    "last_link": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/"
   }
 }
