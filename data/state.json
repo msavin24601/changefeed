@@ -1,11 +1,11 @@
 {
   "claude_code": {
-    "last_id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
+    "last_id": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351"
   },
   "cursor": {
     "last_link": "https://cursor.com/changelog/multiplayer-slack"
   },
   "github": {
-    "last_link": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/"
+    "last_link": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
   }
 }
